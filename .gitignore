@@ -4,6 +4,9 @@ tmp_*
 *.log
 *.lock
 *.swp
+*.bak
+*.displayprio_bak
+*.backup_*
 
 # Editor settings
 .vscode/
