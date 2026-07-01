@@ -1,0 +1,17 @@
+{
+  "red_light_violation_image": {
+    "enabled": true,
+    "require_red_light": true,
+    "intersection_roi": [0.0, 0.40, 1.0, 0.98],
+    "stop_line_roi": [0.0, 0.56, 1.0, 0.66]
+  },
+  "jaywalking_image": {
+    "enabled": true,
+    "road_roi": [0.0, 0.36, 1.0, 0.98],
+    "crosswalk_roi": [0.08, 0.44, 0.92, 0.78]
+  },
+  "stop_line_violation_image": {
+    "enabled": true,
+    "stop_line_roi": [0.0, 0.56, 1.0, 0.66]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "detector_classes": [
+    "vehicle",
+    "person",
+    "license_plate",
+    "red_light",
+    "green_light"
+  ],
+  "sources": {
+    "bdd100k": {
+      "enabled": true,
+      "use_for_detector": true,
+      "use_for_ocr": false,
+      "allowed_classes": [
+        "vehicle",
+        "person",
+        "red_light",
+        "green_light"
+      ]
+    },
+    "ccpd": {
+      "enabled": true,
+      "use_for_detector": true,
+      "use_for_ocr": true,
+      "allowed_classes": [
+        "license_plate"
+      ]
+    },
+    "indian": {
+      "enabled": true,
+      "use_for_detector": true,
+      "use_for_ocr": true,
+      "allowed_classes": [
+        "license_plate"
+      ]
+    },
+    "europe": {
+      "enabled": true,
+      "use_for_detector": true,
+      "use_for_ocr": true,
+      "allowed_classes": [
+        "license_plate"
+      ]
+    },
+    "euro_usa": {
+      "enabled": true,
+      "use_for_detector": true,
+      "use_for_ocr": true,
+      "allowed_classes": [
+        "license_plate"
+      ]
+    },
+    "voc2007": {
+      "enabled": false,
+      "use_for_detector": false,
+      "use_for_ocr": false,
+      "allowed_classes": []
+    },
+    "unlabeled": {
+      "enabled": false,
+      "use_for_detector": false,
+      "use_for_ocr": false,
+      "allowed_classes": []
+    }
+  },
+  "ocr": {
+    "drop_mojibake_labels": true,
+    "display_alnum_tail_only": true,
+    "min_display_conf": 0.97
+  },
+  "display": {
+    "plate_min_det_conf": 0.55,
+    "plate_min_short_side_px": 20
+  }
+}
+

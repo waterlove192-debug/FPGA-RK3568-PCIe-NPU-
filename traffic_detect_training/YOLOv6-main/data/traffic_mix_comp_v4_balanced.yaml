@@ -1,0 +1,6 @@
+train: G:/traffic_detect/prepared_comp_v4_balanced/det_mix/images/train
+val: G:/traffic_detect/prepared_comp_v4_balanced/det_mix/images/val
+test: G:/traffic_detect/prepared_comp_v4_balanced/det_mix/images/test
+is_coco: False
+nc: 5
+names: ['vehicle', 'person', 'license_plate', 'red_light', 'green_light']

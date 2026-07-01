@@ -1,0 +1,16 @@
+runs/
+archive/
+outputs/
+assets/
+prepared/
+prepared_comp_v7_ratio/
+prepared_comp_v7_ratio85/
+prepared_comp_v7_ratio85_lightboost/
+prepared_comp_v7_ratio85_lightsup/
+06_mynpu_use/
+tmp/
+__pycache__/
+*.pyc
+*.pt
+*.onnx
+*.rknn

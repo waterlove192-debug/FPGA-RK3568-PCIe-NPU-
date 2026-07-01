@@ -1,0 +1,20 @@
+{
+  "red_light_running": {
+    "enabled": true,
+    "stop_line": [0.0, 0.58, 1.0, 0.64],
+    "intersection_roi": [0.0, 0.40, 1.0, 0.98],
+    "direction": "down"
+  },
+  "wrong_way": {
+    "enabled": false,
+    "allowed_direction": [0.0, -1.0],
+    "movement_threshold": 30.0,
+    "min_cosine": -0.3
+  },
+  "jaywalking": {
+    "enabled": true,
+    "road_roi": [0.0, 0.36, 1.0, 0.98],
+    "crosswalk_roi": [0.08, 0.44, 0.92, 0.78],
+    "movement_threshold": 12.0
+  }
+}

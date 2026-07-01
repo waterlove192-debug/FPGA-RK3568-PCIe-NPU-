@@ -52,3 +52,18 @@ tools/_docx_tmp_extract/
 *.pt
 *.onnx
 *.rknn
+
+# Training subproject generated data
+traffic_detect_training/archive/
+traffic_detect_training/assets/
+traffic_detect_training/outputs/
+traffic_detect_training/prepared/
+traffic_detect_training/prepared_comp_v7_ratio/
+traffic_detect_training/prepared_comp_v7_ratio85/
+traffic_detect_training/prepared_comp_v7_ratio85_lightboost/
+traffic_detect_training/prepared_comp_v7_ratio85_lightsup/
+traffic_detect_training/runs/
+traffic_detect_training/06_mynpu_use/
+traffic_detect_training/tmp/
+traffic_detect_training/__pycache__/
+traffic_detect_training/**/*.pyc
