@@ -1,0 +1,51 @@
+# Temporary and local debug files
+tmp_*
+*.tmp
+*.log
+*.lock
+*.swp
+
+# Editor settings
+.vscode/
+tools/.vscode/
+
+# FPGA generated outputs
+fpga_project/project/compile/
+fpga_project/project/constraint_check/
+fpga_project/project/device_map/
+fpga_project/project/generate_bitstream/
+fpga_project/project/place_route/
+fpga_project/project/report_timing/
+fpga_project/project/synthesize/
+fpga_project/project/log/
+fpga_project/project/logbackup/
+fpga_project/project/pds.log
+fpga_project/project/run.log
+fpga_project/project/data.wf
+fpga_project/project/project.pds.lock
+fpga_project/project/ipcore/*/generate.log
+fpga_project/project/ipcore/ddr3/pnr/
+fpga_project/project/ipcore/pcie_test/pnr/
+
+# RK3568 build outputs
+rk3568_project/app_pcie/build/
+rk3568_project/app_pcie/sources/main
+rk3568_project/driver/*.o
+rk3568_project/driver/*.ko
+rk3568_project/driver/*.mod
+rk3568_project/driver/*.mod.c
+rk3568_project/driver/*.cmd
+rk3568_project/driver/.*
+rk3568_project/driver/Module.symvers
+rk3568_project/driver/modules.order
+rk3568_project/new_add_traffic5/*.ko
+rk3568_project/new_add_traffic5/pcie_kms_display_try
+rk3568_project/new_add_traffic5/pcie_preview_npu_async
+
+# Packaging cache
+tools/_docx_tmp_extract/
+
+# Large model and conversion artifacts
+*.pt
+*.onnx
+*.rknn

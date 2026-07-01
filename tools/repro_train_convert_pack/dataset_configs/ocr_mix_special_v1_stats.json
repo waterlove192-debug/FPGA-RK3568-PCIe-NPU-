@@ -1,0 +1,44 @@
+{
+  "final_root": "G:\\Dataset\\车牌数据集\\final_dataset",
+  "base_ocr_root": "G:\\traffic_detect\\prepared\\ocr_mix",
+  "out_root": "G:\\traffic_detect\\prepared\\ocr_mix_special_v1",
+  "raw_counts": {
+    "base_train": 7696,
+    "base_val": 1256,
+    "cbl_selected_train": 38000,
+    "cbl_selected_val": 5200,
+    "crpd_train": 20175,
+    "crpd_val": 3283,
+    "clpd_train": 1080,
+    "clpd_val": 120,
+    "train_total_before_repeat": 66951,
+    "val_total": 9859,
+    "train_total_written_after_repeat": 102129,
+    "val_total_written": 9859
+  },
+  "special_ratio": {
+    "train_before_repeat": 0.525429,
+    "val": 0.556243
+  },
+  "source_counts_train": {
+    "cblprd_train": 38000,
+    "ccpd": 5769,
+    "clpd": 1080,
+    "crpd_CRPD_double_train": 4734,
+    "crpd_CRPD_multi_train": 1902,
+    "crpd_CRPD_single_train": 13539,
+    "europe_crop": 587,
+    "indian": 1340
+  },
+  "source_counts_val": {
+    "cblprd_val": 5200,
+    "ccpd": 1001,
+    "clpd": 120,
+    "crpd_CRPD_double_val": 608,
+    "crpd_CRPD_multi_val": 250,
+    "crpd_CRPD_single_val": 2425,
+    "europe_crop": 74,
+    "indian": 181
+  },
+  "special_repeat": 2
+}
